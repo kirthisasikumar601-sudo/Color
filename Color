@@ -1,0 +1,31 @@
+import java.applet.Applet;
+import java.awt.*;
+
+/*
+<applet code="FontApplet" width=400 height=200>
+</applet>
+*/
+
+public class FontApplet extends Applet {
+
+    public void paint(Graphics g) {
+
+        // First Message - Red Color, Large Font
+        Font f1 = new Font("Arial", Font.BOLD, 24);
+        g.setFont(f1);
+        g.setColor(Color.RED);
+        g.drawString("Welcome to Java Applet", 50, 60);
+
+        // Second Message - Blue Color, Italic Font
+        Font f2 = new Font("Times New Roman", Font.ITALIC, 20);
+        g.setFont(f2);
+        g.setColor(Color.BLUE);
+        g.drawString("Different Font and Size", 50, 110);
+
+        // Third Message - Green Color, Plain Font
+        Font f3 = new Font("Courier", Font.PLAIN, 18);
+        g.setFont(f3);
+        g.setColor(Color.GREEN);
+        g.drawString("Colorful Text Display", 50, 150);
+    }
+}
